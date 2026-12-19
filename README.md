@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Raafat Daif 👋
 
-<!--
-**raafatdaif-debug/raafatdaif-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder based in Riyadh, Saudi Arabia, building practical software and AI automation for construction, glass, marketing, and dental businesses.
 
-Here are some ideas to get you started:
+I focus on turning real operational problems into useful digital tools — from workflow automation and internal systems to customer-facing software that helps teams work faster and more clearly.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Companies & brands
+
+- **Rokaz Construction** — construction
+- **Daif Studio** — software, AI automation, and marketing
+- **Daif Glass** — glass
+- **Denatomy** — dental
+
+## Focus areas
+
+- Practical software for business operations
+- AI automation and intelligent workflows
+- Digital tools for construction, glass, marketing, and dental businesses
+
+🌐 [daifstudio.com](https://daifstudio.com)
